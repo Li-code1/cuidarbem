@@ -134,4 +134,4 @@ Chrome, Edge, Firefox, Safari e navegadores mobile modernos.
 ## 📄 Licença
 
 © 2026 Cuidar Bem — Todos os direitos reservados.
-Desenvolvido por **Liliane Lima** · LC Visia Digital.
+Desenvolvido por **Liliane Lima** .
